@@ -4,6 +4,7 @@ import { getDailyFeed } from "@/lib/dailyCurrentAffairs";
 import { getStudyItems } from "@/lib/studyResources";
 import { studyResourcePages } from "@/data/studyResources";
 import { blogPostList } from "@/data/blogPosts";
+import { monthlyCaPageList } from "@/data/monthlyCurrentAffairs";
 import { examCategoryMap } from "@/data/siteStructure";
 import { redirectSources } from "@/data/redirects.mjs";
 
@@ -91,6 +92,7 @@ export default async function sitemap() {
   const entries = [
     ...getPublicSitemapPaths().map((e) => ({ path: e.path, lastModified: e.lastModified ? new Date(e.lastModified) : undefined })),
     ...blogPostList.map((p) => ({ path: `/blog/${p.slug}`, lastModified: new Date(p.dateModified || p.datePublished) })),
+    ...monthlyCaPageList.map((p) => ({ path: `/current-affairs/${p.slug}`, lastModified: new Date(p.dateModified) })),
     ...categories,
   ];
 

@@ -87,7 +87,11 @@ export default function HomeLatestUpdates({ jobs = [] }) {
         <Link href="/current-affairs/daily" className="font-bold text-[#1565C0] hover:underline">
           daily current affairs MCQs
         </Link>
-        , listed newest first with dates.
+        , listed newest first with dates, or revise the month with our{" "}
+        <Link href="/current-affairs/december-2026-mcqs" className="font-bold text-[#1565C0] hover:underline">
+          December 2026 current affairs MCQs
+        </Link>
+        .
       </p>
     </section>
   );

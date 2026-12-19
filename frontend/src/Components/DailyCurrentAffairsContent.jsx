@@ -25,6 +25,7 @@ export const dailyCaBreadcrumbs = [
 ];
 
 const topicLinks = [
+  { name: "December 2026 current affairs MCQs", path: "/current-affairs/december-2026-mcqs" },
   { name: "Monthly current affairs", path: "/current-affairs/monthly" },
   { name: "Pakistan current affairs", path: "/current-affairs/pakistan" },
   { name: "International current affairs", path: "/current-affairs/international" },

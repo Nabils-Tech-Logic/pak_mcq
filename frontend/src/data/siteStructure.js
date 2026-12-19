@@ -107,6 +107,7 @@ export const siteSections = {
     links: [
       { name: "Daily Current Affairs", path: "/current-affairs/daily", note: "Daily updates for exams" },
       { name: "Monthly Current Affairs", path: "/current-affairs/monthly", note: "Month-wise revision" },
+      { name: "December 2026 Current Affairs MCQs", path: "/current-affairs/december-2026-mcqs", note: "With answers, updated weekly" },
       { name: "International Affairs", path: "/current-affairs/international", note: "World current affairs" },
       { name: "Pakistan Affairs", path: "/current-affairs/pakistan", note: "Pakistan current affairs" },
       { name: "Important MCQs", path: "/current-affairs/important-mcqs", note: "Most expected MCQs" },

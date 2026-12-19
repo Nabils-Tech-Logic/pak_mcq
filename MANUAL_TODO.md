@@ -421,3 +421,12 @@ Content: `frontend/src/data/governmentExamsPillar.js` (page text, comparison tab
 - [ ] Not linked in the body to keep it at 15: /mcqs/kppsc, /past-papers/ppsc, /online-tests/fpsc, /government-exams/kppsc/online-tests/pms, /government-exams/kppsc/eligibility, /government-exams/kppsc/preparation, /category/general-knowledge, /category/islamic-studies, /category/pak-current-affairs, /current-affairs/daily. All return 200 and can be added later.
 - [ ] No external links to provincial commission sites; only fpsc.gov.pk is linked.
 - [ ] Word download: `public/downloads/css-vs-pms-which-is-easier.docx`.
+
+## /current-affairs/december-2026-mcqs (added 19 Dec 2026)
+
+- [ ] **Update this page weekly: re-run the research from the newest event date to 31 December 2026.** Newest event on the page: 18 December 2026. After each update, change `coverage.to` and `dateModified` in `frontend/src/data/monthlyCurrentAffairs/december2026.js`, add the new sources to `CURRENT_AFFAIRS_SOURCES.md`, and rebuild the Word file with `scripts/build_monthly_ca_docx.py`.
+- [ ] Recheck in the next update: World Squash Team Championships final (19 Dec), Starship Flight 16 (no earlier than 20 Dec), Islamabad local government polls (20 Dec), UN Secretary-General selection, UNDOF renewal.
+- [ ] 39 MCQs, short of the target of 40: international has 8 (target 10) and science has 3 (target 4), because no more events could be verified to the sourcing rules. Awards and important days have 4 each (target 3).
+- [ ] Verify by hand (most sensitive or most likely to change): Q6 KP governor's rule extension, Q2 Reko Diq district, Q7 terrorism victims compensation amounts, Q16 CPI 9.7% (the PBS PDF could not be read; the figure came from search extracts), Q12 IMF fourth review and the $1.2bn release, Q18 G20 2027 presidency (UK), Q19 Resolution 2840 (adoption date 7 or 8 Dec), Q21 Eisenkot as Israel PM, Q34 Time Person of the Year (Dario Amodei: written by Claude, an Anthropic model, so check it independently), Q33 Nobel Literature (Anne Carson; nobelprize.org blocked direct fetching).
+- [ ] Q36 and Q37 (Human Rights Day, Migrants Day) use the fixed UN observance dates only; the 2026 themes were not confirmed on an official page, so no theme is asked.
+- [ ] Monthly template: add a month by creating `frontend/src/data/monthlyCurrentAffairs/<month><year>.js` and listing it in `index.js`. The route, sitemap, hub links and category link pick it up automatically.

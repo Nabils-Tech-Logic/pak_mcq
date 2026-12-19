@@ -134,6 +134,7 @@ const syllabusItems = [
   {
     title: "Current Affairs",
     text: "Covers recent national and international developments, government policy, and major events. Preparation strategy: this subject demands ongoing attention rather than one-time study — set aside regular time to review recent developments, since outdated material actively hurts performance here.",
+    link: { href: "/current-affairs/december-2026-mcqs", label: "Practise December 2026 current affairs MCQs" },
   },
   {
     title: "English",

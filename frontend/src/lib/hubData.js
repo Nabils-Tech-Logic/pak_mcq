@@ -8,6 +8,7 @@ import {
 import { blogPostList } from "@/data/blogPosts";
 import { getSubjectBanks } from "@/lib/mcqData";
 import { displayDate } from "@/lib/dates";
+import { monthlyCaLinks } from "@/data/monthlyCurrentAffairs";
 
 /** Official websites of the testing bodies (owner should re-verify — see MANUAL_TODO.md). */
 export const OFFICIAL_SITES = {
@@ -129,6 +130,11 @@ export async function getTopicHubData(kind, slug) {
   if (kind === "current-affairs") {
     const caBanks = banks.filter((b) => /current-affairs/.test(b.slug));
     const populated = bankItems(caBanks);
+    groups.push({
+      id: "monthly-current-affairs-mcqs",
+      title: "Month-wise Current Affairs MCQs",
+      items: monthlyCaLinks.map((l) => ({ ...l, note: "With answers and sources" })),
+    });
     groups.push({
       id: "current-affairs-banks",
       title: "Current Affairs MCQ Sections",

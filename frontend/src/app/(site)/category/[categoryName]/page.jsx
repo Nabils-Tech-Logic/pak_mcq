@@ -9,6 +9,8 @@ import FaqSchema from "@/seo/FaqSchema";
 import { absoluteUrl } from "@/data/siteConfig";
 import { GkTop, GkBottom } from "@/Components/GkCategoryContent";
 import { gkPage, gkFaqs } from "@/data/gkCategoryContent";
+import Link from "next/link";
+import { monthlyCaLinks } from "@/data/monthlyCurrentAffairs";
 
 export const revalidate = 3600;
 
@@ -121,6 +123,24 @@ export default async function Page({ params, searchParams }) {
         bottomContent: <GkBottom />,
       }
     : {};
+  // Pakistan current affairs bank: point to the month-wise MCQ pages above the question list.
+  const caProps =
+    data.slug === "pak-current-affairs" && monthlyCaLinks.length
+      ? {
+          topContent: (
+            <section className="mt-6 md:mt-8 bg-white rounded-none md:rounded-2xl border border-x-0 md:border border-slate-100 shadow-sm px-5 py-5 md:px-8 md:py-6">
+              {data.intro ? <p className="text-sm md:text-[15px] text-slate-600 leading-relaxed">{data.intro}</p> : null}
+              <p className="text-sm md:text-[15px] text-slate-600 leading-relaxed mt-2">
+                Revising month by month? Try the{" "}
+                <Link href={monthlyCaLinks[0].path} className="font-bold text-[#1565C0] hover:underline">
+                  {monthlyCaLinks[0].name}
+                </Link>
+                , with answers and a source for every question.
+              </p>
+            </section>
+          ),
+        }
+      : {};
 
   return (
     <>
@@ -143,6 +163,7 @@ export default async function Page({ params, searchParams }) {
         }}
         related={data.related}
         {...gkProps}
+        {...caProps}
       />
     </>
   );
