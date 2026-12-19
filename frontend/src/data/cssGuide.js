@@ -38,7 +38,7 @@ export const cssGuideSections = [
       },
       {
         type: "p",
-        text: "CSS officers serve in different occupational groups, such as the Pakistan Administrative Service, the Police Service of Pakistan and the Foreign Service of Pakistan, among others. The groups and the number of posts offered can change from year to year, so always read the official advertisement.",
+        text: "CSS officers serve in different occupational groups, such as the Pakistan Administrative Service, the Police Service of Pakistan and the Foreign Service of Pakistan, among others. The groups and the number of posts offered can change from year to year, so always read the official advertisement. If you are aiming for a field post, read [how to become an assistant commissioner in Pakistan](/blog/how-to-become-assistant-commissioner-in-pakistan).",
       },
       {
         type: "p",

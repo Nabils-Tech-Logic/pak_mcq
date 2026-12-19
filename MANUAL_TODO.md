@@ -373,3 +373,29 @@ Content: `frontend/src/data/governmentExamsPillar.js` (page text, comparison tab
 **Other:**
 - [ ] `PILLAR_AUDIT.md` was found empty on 10 Dec 2026 (0 bytes) after the audit was written; the full audit is in `PILLAR_AUDIT.docx`.
 - [ ] PDF download for this page was skipped by decision; add later if wanted.
+
+## /blog/how-to-become-assistant-commissioner-in-pakistan (added 19 Dec 2026)
+
+**Sources checked:**
+- Dawn (dawn.com/news/1765183) reported KP posting PAS and PMS officers as assistant commissioners in BS-17 under a post-sharing formula. This supports "AC posts are shared between PAS and provincial service officers" and "generally BS-17".
+- Express Tribune (tribune.com.pk/story/1457561) reported PMS officers posted as additional assistant commissioners. This supports the AAC wording.
+- No official FPSC or Establishment Division page was fetched for this post. The claims below still need checking against fpsc.gov.pk and the provincial S&GAD sites.
+
+**Claims to verify:**
+- [ ] AC is "generally a BS-17" field post at tehsil or sub-division level.
+- [ ] AC posts in the provinces are shared between PAS and provincial service officers.
+- [ ] CSS stages: MPT, written, medical, psychological assessment, interview (same as `/government-exams/css`).
+- [ ] CSS group allocation uses merit, candidate preferences and the allocation rules of that year; training comes before the first field posting.
+- [ ] Provincial exam names: PPSC PMS (Punjab), KPPSC PMS (KP), SPSC CCE (Sindh).
+- [ ] Provincial officers "commonly start at sub-division level, sometimes as additional assistant commissioner".
+- [ ] FAQ: CSS and PMS generally ask for a bachelor's degree in any subject (exact rules are deferred to the advertisement).
+- [ ] FAQ: women compete on the same merit; any quota is deferred to the advertisement.
+- [ ] FAQ: "roughly a year" of preparation is presented as common practice, not a rule.
+- [ ] Duties list (revenue, land records, price control, law-and-order coordination, development schemes, emergencies) is general. Check it against a provincial S&GAD job description if one is available.
+
+**Not stated on purpose:** age limits, relaxations, fees, seats, marks, salaries, quotas, names of office-holders.
+
+**Links:**
+- [ ] Removed 4 body links to stay within 15 (BPS pay scale post, /category/pak-current-affairs, /current-affairs/daily, /study-resources/interview-preparation). The BPS post is still linked under Related reading.
+- [ ] No link to a Balochistan route; the BPSC page was not checked for a PMS/CCE section.
+- [ ] Word download: `public/downloads/how-to-become-assistant-commissioner-in-pakistan.docx`, built with `scripts/export-blog-json.mjs` + `scripts/build_blog_docx.py`. Rebuild it after any text change.

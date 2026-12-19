@@ -12,6 +12,7 @@ import {
   FaClock,
   FaUser,
   FaExternalLinkAlt,
+  FaFileWord,
 } from "react-icons/fa";
 import Breadcrumbs from "@/Components/Breadcrumbs";
 import BlogCoverArt, { getBlogCoverVariant } from "@/Components/BlogCoverArt";
@@ -242,9 +243,21 @@ function formatDate(dateStr) {
 
 export default function BlogPost({ post }) {
   const [openFaq, setOpenFaq] = useState(0);
-  const officialCommission = post.category.startsWith("FPSC")
-    ? { name: "FPSC", url: "https://www.fpsc.gov.pk/" }
-    : { name: "KPPSC", url: "https://www.kppsc.gov.pk/" };
+  const officialCommission =
+    post.officialSource ||
+    (post.category.startsWith("FPSC")
+      ? { name: "FPSC", url: "https://www.fpsc.gov.pk/" }
+      : { name: "KPPSC", url: "https://www.kppsc.gov.pk/" });
+
+  const downloadButton = post.downloadDocx && (
+    <a
+      href={post.downloadDocx}
+      download
+      className="inline-flex items-center gap-2 rounded-xl bg-[#1565C0] hover:bg-[#0d47a1] text-white text-sm font-bold px-5 py-3 transition-colors"
+    >
+      <FaFileWord size={14} /> Download this guide (Word .docx)
+    </a>
+  );
 
   const breadcrumbs = [
     { name: "Home", path: "/" },
@@ -319,7 +332,24 @@ export default function BlogPost({ post }) {
               ))}
             </div>
           )}
+          {downloadButton && <div className="mt-5">{downloadButton}</div>}
         </div>
+
+        {post.shortAnswer && (
+          <aside className="rounded-2xl border border-emerald-100 bg-emerald-50/60 p-6 md:p-7 mb-8" aria-label={post.shortAnswer.title}>
+            <h2 id="short-answer" className="text-base font-black text-emerald-800 mb-3 scroll-mt-24">
+              {post.shortAnswer.title}
+            </h2>
+            <ul className="space-y-2 text-sm text-slate-700 leading-relaxed">
+              {post.shortAnswer.items.map((item) => (
+                <li key={item} className="flex gap-2.5 items-start">
+                  <FaCheck className="text-emerald-500 mt-1 shrink-0" size={11} />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        )}
 
         {/* Table of contents */}
         {post.sections?.length > 3 && (
@@ -394,6 +424,13 @@ export default function BlogPost({ post }) {
                 );
               })}
             </div>
+          </section>
+        )}
+
+        {downloadButton && (
+          <section className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 md:p-8 mt-8 flex flex-wrap items-center justify-between gap-4">
+            <p className="text-sm text-slate-600">Want to read this offline or print it? Get the full guide as a Word file.</p>
+            {downloadButton}
           </section>
         )}
 

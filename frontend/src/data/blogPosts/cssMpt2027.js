@@ -44,6 +44,7 @@ export const cssMpt2027 = {
       path: "/blog/fpsc-vs-ppsc-vs-kppsc-public-service-commissions-pakistan",
     },
     { name: "CSS Exam in Pakistan – Complete Guide", path: "/government-exams/css" },
+    { name: "How to Become an Assistant Commissioner in Pakistan", path: "/blog/how-to-become-assistant-commissioner-in-pakistan" },
     { name: "Current Affairs", path: "/current-affairs" },
     { name: "FPSC online tests", path: "/online-tests/fpsc" },
     { name: "FPSC MCQs", path: "/mcqs/fpsc" },

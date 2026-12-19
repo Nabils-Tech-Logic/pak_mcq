@@ -14,7 +14,7 @@ export const interviewPreparation = {
   intro: [
     "Clearing the written test feels like the finish line. It is not. The interview carries real weight, and many candidates walk in having prepared nothing except their written subjects. Start preparing for it early.",
     "A government job interview is usually a conversation with a small panel. They want to see how you think, how well you understand the job, and how calmly you speak under pressure. Nobody expects you to know everything. They do expect you to know yourself, your post and your province, and to hold a sensible view on the main issues of the day.",
-    "Use the advice below as a general checklist. Procedures differ by commission and post, so read your interview call letter carefully. To see where the interview sits in each exam, read the [CSS guide](/government-exams/css), the [PMS guide](/government-exams/pms) and the [KPPSC preparation guide](/government-exams/kppsc/preparation), or browse all [government exams](/government-exams). Keep up with [current affairs](/current-affairs) as well."
+    "Use the advice below as a general checklist. Procedures differ by commission and post, so read your interview call letter carefully. To see where the interview sits in each exam, read the [CSS guide](/government-exams/css), the [PMS guide](/government-exams/pms) and the [KPPSC preparation guide](/government-exams/kppsc/preparation), or browse all [government exams](/government-exams). Aiming for the PAS or PMS interview? Read our [assistant commissioner career guide](/blog/how-to-become-assistant-commissioner-in-pakistan). Keep up with [current affairs](/current-affairs) as well."
   ],
   sections: [
     {

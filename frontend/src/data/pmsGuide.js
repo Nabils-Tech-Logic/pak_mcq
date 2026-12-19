@@ -39,7 +39,7 @@ export const pmsGuideSections = [
     blocks: [
       {
         type: "p",
-        text: "PMS stands for Provincial Management Service. It is the main entry route into a province's administrative cadre. Successful candidates usually start as BS-17 officers in the provincial government, working in field administration and provincial departments.",
+        text: "PMS stands for Provincial Management Service. It is the main entry route into a province's administrative cadre. Successful candidates usually start as BS-17 officers in the provincial government, working in field administration and provincial departments. Our guide on [becoming an assistant commissioner through CSS or PMS](/blog/how-to-become-assistant-commissioner-in-pakistan) compares the two routes.",
       },
       {
         type: "p",
