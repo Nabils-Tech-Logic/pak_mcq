@@ -221,8 +221,8 @@ function BlockRenderer({ block }) {
         <div className="space-y-4">
           {block.items.map((sub) => (
             <article key={sub.title} className="rounded-xl border border-slate-100 bg-slate-50/70 p-4 md:p-5">
-              <h3 className="text-base font-black text-[#1565C0] mb-2">{sub.title}</h3>
-              <p className="text-sm text-slate-600 leading-relaxed">{sub.text}</p>
+              <h3 id={sub.id} className="text-base font-black text-[#1565C0] mb-2 scroll-mt-24">{sub.title}</h3>
+              <RichParagraph text={sub.text} links={sub.links} />
             </article>
           ))}
         </div>

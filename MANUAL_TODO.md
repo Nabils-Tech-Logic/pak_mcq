@@ -430,3 +430,20 @@ Content: `frontend/src/data/governmentExamsPillar.js` (page text, comparison tab
 - [ ] Verify by hand (most sensitive or most likely to change): Q6 KP governor's rule extension, Q2 Reko Diq district, Q7 terrorism victims compensation amounts, Q16 CPI 9.7% (the PBS PDF could not be read; the figure came from search extracts), Q12 IMF fourth review and the $1.2bn release, Q18 G20 2027 presidency (UK), Q19 Resolution 2840 (adoption date 7 or 8 Dec), Q21 Eisenkot as Israel PM, Q34 Time Person of the Year (Dario Amodei: written by Claude, an Anthropic model, so check it independently), Q33 Nobel Literature (Anne Carson; nobelprize.org blocked direct fetching).
 - [ ] Q36 and Q37 (Human Rights Day, Migrants Day) use the fixed UN observance dates only; the 2026 themes were not confirmed on an official page, so no theme is asked.
 - [ ] Monthly template: add a month by creating `frontend/src/data/monthlyCurrentAffairs/<month><year>.js` and listing it in `index.js`. The route, sitemap, hub links and category link pick it up automatically.
+
+## /blog/pms-syllabus-2026-new-paper-pattern (added 19 Dec 2026)
+
+**Sources checked:** web search on 19 Dec 2026 found ilmkidunya, result.pk, Daily Pakistan and ProPakistani coverage of PPSC Advertisement No. 12/2026. It confirmed 48 BS-17 posts (45 PMS, 1 ETO, 2 AD Local Fund Audit), 1,100 written + 300 viva = 1,400, closing date 30 Nov 2026, age limit 30 to 32, attempts 3 to 4, and age counted as of 1 Jan 2027. The ppsc.gop.pk advertisement PDF was not opened, and no source in that search stated the 11-paper count. That count comes from the brief (ProPakistani, 11 Nov 2026).
+
+**Verify on ppsc.gop.pk:**
+- [ ] 11 papers x 100 marks; 10 compulsory + 1 optional; the names of the 10 compulsory subjects.
+- [ ] Optional list of "about 30" subjects and the examples given.
+- [ ] Paper numbering I to XI and the format column (I-II MCQ, III-V subjective, VI-X 25 MCQ + 75 subjective, XI subjective). Labelled "reported" on the page.
+- [ ] Qualifying rules: 33% in MART, 40 in each other paper, 550/1,100 for interview, 50% in interview.
+- [ ] Negative marking of 0.25 in the General Knowledge paper.
+- [ ] Old layout (9 papers, 1,200 written, 6x100 + 3x200, psychological assessment + interview 200). This is from prep-site summaries.
+- [ ] Eligibility changes: age 21 to 32, attempts 3 to 4, one-time for 2026 and 2027, age as of 1 Jan 2027, second-division bachelor's, Punjab domicile, closing date 30 Nov 2026. Labelled "reported".
+
+**Links:** `/category/urdu` redirects (308) to `/category/urdu-mcqs`, so the post links the final URL. No other link was dropped.
+**Template change:** blog posts can set `brandInTitle: false` so the title is used as-is (used here to keep it at 54 characters). Other posts are unchanged.
+**Word file:** the PMS .docx was open in Word during the last rebuild. The refreshed copy is in the scratchpad; swap it in after closing Word.

@@ -23,7 +23,7 @@ export const syllabus = {
       blocks: [
         {
           type: "p",
-          text: "Federal: [FPSC](/government-exams/fpsc) and [CSS](/government-exams/css). Provincial: [PPSC](/government-exams/ppsc), [KPPSC](/government-exams/kppsc) (see the [KPPSC syllabus page](/government-exams/kppsc/syllabus)), [SPSC](/government-exams/spsc), [BPSC](/government-exams/bpsc), [AJKPSC](/government-exams/ajkpsc) and [PMS](/government-exams/pms). Testing services: [NTS](/government-exams/nts), [ETEA](/government-exams/etea) and [OTS](/government-exams/ots).",
+          text: "Federal: [FPSC](/government-exams/fpsc) and [CSS](/government-exams/css). Provincial: [PPSC](/government-exams/ppsc), [KPPSC](/government-exams/kppsc) (see the [KPPSC syllabus page](/government-exams/kppsc/syllabus)), [SPSC](/government-exams/spsc), [BPSC](/government-exams/bpsc), [AJKPSC](/government-exams/ajkpsc) and [PMS](/government-exams/pms), including [PPSC's new 11-paper PMS pattern](/blog/pms-syllabus-2026-new-paper-pattern). Testing services: [NTS](/government-exams/nts), [ETEA](/government-exams/etea) and [OTS](/government-exams/ots).",
         },
       ],
     },

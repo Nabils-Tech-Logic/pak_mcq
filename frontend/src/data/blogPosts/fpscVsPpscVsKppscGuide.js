@@ -125,9 +125,10 @@ export const fpscVsPpscVsKppscGuide = {
         },
         {
           type: "paragraph",
-          text: "See the PPSC Exam Guide for a full breakdown of how PPSC recruitment and preparation works.",
+          text: "See the PPSC Exam Guide for a full breakdown of how PPSC recruitment and preparation works. Preparing for Punjab PMS? Read about PPSC's new 11-paper PMS pattern for CCE 2026.",
           links: [
             { href: "/government-exams/ppsc", label: "PPSC Exam Guide" },
+            { href: "/blog/pms-syllabus-2026-new-paper-pattern", label: "PPSC's new 11-paper PMS pattern" },
           ],
         },
       ],

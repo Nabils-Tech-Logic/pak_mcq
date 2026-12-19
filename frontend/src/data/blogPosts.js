@@ -9,6 +9,7 @@ import { cssMpt2027 } from "./blogPosts/cssMpt2027";
 import { kppscPmsOfficerWrittenExam2026 } from "./blogPosts/kppscPmsOfficerWrittenExam2026";
 import { howToBecomeAssistantCommissioner } from "./blogPosts/howToBecomeAssistantCommissioner";
 import { cssVsPmsWhichIsEasier } from "./blogPosts/cssVsPmsWhichIsEasier";
+import { pmsSyllabus2026NewPattern } from "./blogPosts/pmsSyllabus2026NewPattern";
 
 export const blogPosts = {
   "how-to-prepare-for-kppsc-exams-2026": {
@@ -551,6 +552,8 @@ export const blogPosts = {
   "how-to-become-assistant-commissioner-in-pakistan": howToBecomeAssistantCommissioner,
 
   "css-vs-pms-which-is-easier": cssVsPmsWhichIsEasier,
+
+  "pms-syllabus-2026-new-paper-pattern": pmsSyllabus2026NewPattern,
 };
 
 export const blogPostList = Object.values(blogPosts).sort(

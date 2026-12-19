@@ -158,7 +158,7 @@ export const geSituations = [
   },
   {
     title: "You want an officer career in your own province",
-    text: "Look at the [PMS exam](/government-exams/pms) of your province. Each commission runs it under its own rules, and the name is not always \"PMS\". Your domicile usually decides which one you can sit, so start with your own province's commission.",
+    text: "Look at the [PMS exam](/government-exams/pms) of your province. Each commission runs it under its own rules, and the name is not always \"PMS\". Your domicile usually decides which one you can sit, so start with your own province's commission. In Punjab, read [PPSC's new 11-paper PMS pattern](/blog/pms-syllabus-2026-new-paper-pattern) for CCE 2026.",
   },
   {
     title: "You live in Khyber Pakhtunkhwa",

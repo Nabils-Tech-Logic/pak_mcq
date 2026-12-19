@@ -143,7 +143,7 @@ export const pmsGuideSections = [
       },
       {
         type: "p",
-        text: "Compulsory papers, optional groups and marks are not the same in every province. Take the list from the latest advertisement and syllabus of your provincial commission, not from a friend's notes from another province.",
+        text: "Compulsory papers, optional groups and marks are not the same in every province. Take the list from the latest advertisement and syllabus of your provincial commission, not from a friend's notes from another province. Punjab candidates should read our breakdown of [PPSC's new 11-paper PMS pattern](/blog/pms-syllabus-2026-new-paper-pattern).",
       },
     ],
   },

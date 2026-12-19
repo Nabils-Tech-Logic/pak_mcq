@@ -17,15 +17,16 @@ export async function generateMetadata({ params }) {
 
   const canonical = `/blog/${post.slug}`;
   const titleBase = post.metaTitle.replace(/\s*\|\s*PakLearners\s*$/i, "").trim();
+  const fullTitle = post.brandInTitle === false ? titleBase : `${titleBase} | PakLearners`;
 
   return {
     title: {
-      absolute: `${titleBase} | PakLearners`,
+      absolute: fullTitle,
     },
     description: post.metaDescription,
     alternates: { canonical },
     openGraph: {
-      title: `${titleBase} | PakLearners`,
+      title: fullTitle,
       description: post.metaDescription,
       url: canonical,
       type: "article",
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }) {
     },
     twitter: {
       card: "summary_large_image",
-      title: `${titleBase} | PakLearners`,
+      title: fullTitle,
       description: post.metaDescription,
     },
   };

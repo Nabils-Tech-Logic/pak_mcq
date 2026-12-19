@@ -28,7 +28,11 @@ const examTypes = [
         <Link href="/government-exams/css" className="font-bold text-[#1565C0] hover:underline">
           CSS
         </Link>
-        , conducted by FPSC rather than PPSC.
+        , conducted by FPSC rather than PPSC. For the competitive exam&apos;s 2026 papers and marks, see{" "}
+        <Link href="/blog/pms-syllabus-2026-new-paper-pattern" className="font-bold text-[#1565C0] hover:underline">
+          PPSC&apos;s new 11-paper PMS pattern
+        </Link>
+        .
       </>
     ),
   },
