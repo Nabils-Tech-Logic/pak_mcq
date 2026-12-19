@@ -117,7 +117,7 @@ export const pmsGuideSections = [
       },
       {
         type: "p",
-        text: "If you want to stay close to home and know your province well, PMS is a strong option. Many students sit both, since the core preparation overlaps.",
+        text: "If you want to stay close to home and know your province well, PMS is a strong option. Many students sit both, since the core preparation overlaps. For a fuller side-by-side view and a way to decide, read our [CSS vs PMS decision guide](/blog/css-vs-pms-which-is-easier).",
       },
     ],
   },

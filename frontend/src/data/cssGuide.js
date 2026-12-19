@@ -192,7 +192,7 @@ export const cssGuideSections = [
       },
       {
         type: "p",
-        text: "Considering provincial service too? CSS is federal (FPSC), while PMS is held by provincial commissions; see our [PMS exam guide](/government-exams/pms).",
+        text: "Considering provincial service too? CSS is federal (FPSC), while PMS is held by provincial commissions; see our [PMS exam guide](/government-exams/pms). Still deciding? Read [CSS vs PMS: which exam to choose](/blog/css-vs-pms-which-is-easier).",
       },
     ],
   },

@@ -66,6 +66,16 @@ def main(src, out):
                     p = doc.add_paragraph(style="List Number")
                     p.add_run(item.get("title", "") + " ").bold = True
                     p.add_run(item.get("text", ""))
+            elif kind == "plans":
+                for plan in block["items"]:
+                    doc.add_heading(plan["title"], level=2)
+                    for b in plan["bullets"]:
+                        doc.add_paragraph(b, style="List Bullet")
+            elif kind == "timeline":
+                for item in block["items"]:
+                    p = doc.add_paragraph()
+                    p.add_run(f'{item["label"]}: {item["title"]}. ').bold = True
+                    p.add_run(item["text"])
             elif kind == "subsections":
                 for sub in block["items"]:
                     doc.add_heading(sub["title"], level=2)

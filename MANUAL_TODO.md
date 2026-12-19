@@ -399,3 +399,25 @@ Content: `frontend/src/data/governmentExamsPillar.js` (page text, comparison tab
 - [ ] Removed 4 body links to stay within 15 (BPS pay scale post, /category/pak-current-affairs, /current-affairs/daily, /study-resources/interview-preparation). The BPS post is still linked under Related reading.
 - [ ] No link to a Balochistan route; the BPSC page was not checked for a PMS/CCE section.
 - [ ] Word download: `public/downloads/how-to-become-assistant-commissioner-in-pakistan.docx`, built with `scripts/export-blog-json.mjs` + `scripts/build_blog_docx.py`. Rebuild it after any text change.
+
+## /blog/css-vs-pms-which-is-easier (added 19 Dec 2026)
+
+**Sources checked:** no official page was fetched for this post. Every claim is general and matches wording already on `/government-exams/css`, `/government-exams/pms` and `/blog/fpsc-vs-ppsc-vs-kppsc-public-service-commissions-pakistan`. Verify against fpsc.gov.pk, ppsc.gop.pk, kppsc.gov.pk, spsc.gov.pk and bpsc.gob.pk.
+
+**Claims to verify:**
+- [ ] Both CSS and PMS usually start at BS-17 (same as the PMS guide table).
+- [ ] PMS is usually limited to domicile holders of the province.
+- [ ] Sindh and Balochistan usually advertise a combined competitive exam (same wording as `/government-exams/pms`).
+- [ ] Some provincial commissions hold a screening test and others go straight to written papers.
+- [ ] CSS stages: MPT, written, medical, psychological assessment, interview.
+- [ ] CSS group allocation uses merit, preferences and that year's rules; some CSS groups serve abroad.
+- [ ] Field posts such as assistant commissioner are shared between federal and provincial officers (Dawn, dawn.com/news/1765183).
+- [ ] Shared subjects: essay, précis, current affairs, Pakistan affairs, Islamic studies; PMS can include province-specific content.
+- [ ] FAQ: candidates can generally sit both in the same year if eligible (same as the PMS guide FAQ).
+
+**Not stated on purpose:** which exam is easier as a fact, pass rates, candidate numbers, seats, age limits, attempts, fees, marks, salaries, quotas, dates.
+
+**Links:**
+- [ ] Not linked in the body to keep it at 15: /mcqs/kppsc, /past-papers/ppsc, /online-tests/fpsc, /government-exams/kppsc/online-tests/pms, /government-exams/kppsc/eligibility, /government-exams/kppsc/preparation, /category/general-knowledge, /category/islamic-studies, /category/pak-current-affairs, /current-affairs/daily. All return 200 and can be added later.
+- [ ] No external links to provincial commission sites; only fpsc.gov.pk is linked.
+- [ ] Word download: `public/downloads/css-vs-pms-which-is-easier.docx`.

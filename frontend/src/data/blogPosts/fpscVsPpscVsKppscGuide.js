@@ -43,6 +43,7 @@ export const fpscVsPpscVsKppscGuide = {
     { name: "FPSC exam guide", path: "/government-exams/fpsc" },
     { name: "PPSC exam guide", path: "/government-exams/ppsc" },
     { name: "KPPSC exam guide", path: "/government-exams/kppsc" },
+    { name: "CSS vs PMS: which exam should you choose?", path: "/blog/css-vs-pms-which-is-easier" },
     { name: "All government exams", path: "/government-exams" },
     { name: "Browse current job openings", path: "/jobs" },
   ],

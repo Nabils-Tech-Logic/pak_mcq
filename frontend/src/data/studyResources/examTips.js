@@ -14,7 +14,7 @@ export const examTips = {
   intro: [
     "Two students with the same knowledge can get very different marks. The difference is usually in the hall: one runs out of time, the other finishes calmly with ten minutes left to check. Most of that gap can be closed.",
     "Test skills can be practised like any subject. You learn to pace yourself, to skip and return, to read every option, and to stay calm when three hard questions arrive together. Speed comes from practice. None of this needs talent. It needs a few honest timed tests before the real one, and a look at where your minutes went.",
-    "The tips below are general, and each test has its own rules, so read the instructions on your paper and your roll number slip. Practise them with [online tests](/online-tests), [past papers](/past-papers) and topic-wise [MCQs](/mcqs). Before that, make sure you are studying the right [syllabus](/study-resources/syllabus), and keep short [study notes](/study-resources/study-notes) for the final week."
+    "The tips below are general, and each test has its own rules, so read the instructions on your paper and your roll number slip. Practise them with [online tests](/online-tests), [past papers](/past-papers) and topic-wise [MCQs](/mcqs). Before that, make sure you are studying the right [syllabus](/study-resources/syllabus), and keep short [study notes](/study-resources/study-notes) for the final week. If you are torn between the federal and provincial exams, our [CSS vs PMS comparison](/blog/css-vs-pms-which-is-easier) helps you pick one."
   ],
   sections: [
     {
