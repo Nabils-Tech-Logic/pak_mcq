@@ -83,6 +83,7 @@ export const howToBecomeAssistantCommissioner = {
         {
           type: "paragraph",
           text: "It is a field post, generally in BS-17, and it is usually an officer's first taste of real administration. If you want to understand what BS-17 means against other grades, our BPS pay scale 2026 explainer walks through the grade system without inventing salary figures.",
+          links: [{ href: "/blog/bps-pay-scale-2026-pakistan-explained", label: "BPS pay scale 2026 explainer" }],
         },
         {
           type: "paragraph",
@@ -239,6 +240,8 @@ export const howToBecomeAssistantCommissioner = {
           links: [
             { href: "/category/pak-study", label: "Pak Study MCQs" },
             { href: "/category/general-knowledge", label: "general knowledge category" },
+            { href: "/category/pak-current-affairs", label: "Pakistan current affairs section" },
+            { href: "/current-affairs/daily", label: "daily current affairs notes" },
           ],
         },
         {
@@ -272,6 +275,7 @@ export const howToBecomeAssistantCommissioner = {
         {
           type: "paragraph",
           text: "Our interview preparation checklist gives you a structured way to rehearse.",
+          links: [{ href: "/study-resources/interview-preparation", label: "interview preparation checklist" }],
         },
       ],
     },
